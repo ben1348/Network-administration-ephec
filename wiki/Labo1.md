@@ -96,6 +96,7 @@ pour finir on va configurer un simple règle de firewall pour autoriser le trafi
 ![firewall](image/labo1/rules_configuration_Opt2.png)
 ici cliquer sur un des 2 add pour ajouter une règle de firewall.
 dans cette règle on va mettre protocol en Any et source en Any meme chose pour destination.
+
 save puis appliquer les changements.
 
 #### Serveur DHCP
