@@ -1,4 +1,4 @@
-# Labo 1
+# Labo 2
 dans ses notes je vais parler de comment faire un cluster avec 2 node proxmox & voir les concept lieux aux cluster
 - le stocage disque, ZFS & LVM
 
